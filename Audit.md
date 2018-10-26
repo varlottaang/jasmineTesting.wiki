@@ -3,6 +3,8 @@
 
 # To do app
 ### Score
+
+![todo_img](https://github.com/varlottaang/jasmineTesting/blob/master/img/to-do-app.png)
 * Performance **62**
 * Progressive Web App **38**
 * Accessibility **58**
@@ -18,6 +20,7 @@ Another feature to improve could be HTTP requests. The app uses HTTP/1 and HTTP/
 
 # Todolistme
 ### Score
+![listme_img](https://github.com/varlottaang/jasmineTesting/blob/master/img/todolistmeAudit.png)
 * Performance **39**
 * Progressive Web App **4**
 * Accessibility **54**
