@@ -11,7 +11,7 @@ The to-do-list app is designed using the Model-View-Controller(MVC) design patte
 The controller is also the entry point for an automated test using Jasmine.
 
 Layers:
-* **Controller** (actions are clled from here):
+* **Controller** (actions are called from here):
 
 ***
 
