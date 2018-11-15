@@ -11,6 +11,8 @@ TodoMVC is a project which offers the same Todo application implemented using M
 * **Controllers** handle the input (e.g clicks, user actions) in an application and Views can be considered as handling the output. When a Controller updates the state of a model (such as editing the caption on a Photo), it doesn’t directly tell the View. This is what the observing nature of the View and Model relationship is for.
 
 **Documentation**
+
+* [Home](https://github.com/varlottaang/jasmineTesting/wiki)
 * [TodoList App](https://github.com/varlottaang/jasmineTesting/wiki/to-do-list-app)
 * [Bug Fixing](https://github.com/varlottaang/jasmineTesting/wiki/Bug-fixing)
 * [Audit](https://github.com/varlottaang/jasmineTesting/wiki/Audit)
