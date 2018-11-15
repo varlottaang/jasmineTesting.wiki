@@ -4,7 +4,7 @@
 
 `Controller.prototype.adddItem = function (title)`
 
-There was a typo in addItem that cracked the newTodo function on line 16 (unresolved) and made impossible to create the addItem object.
+There was a typo in addItem that cracked the newTodo function on line 16 (unresolved). The addItem object was not created. 
 
 
 * ### **store.js line 84**
