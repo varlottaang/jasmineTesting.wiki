@@ -1,5 +1,5 @@
 * [Home](https://github.com/varlottaang/jasmineTesting/wiki)
 * [Intro](https://github.com/varlottaang/jasmineTesting/wiki/Intro)
-* [TodoList App](https://github.com/varlottaang/jasmineTesting/wiki/To-do-list-app)
+* [TodoList App](https://github.com/varlottaang/jasmineTesting/wiki/Todo-List-App)
 * [Bug Fixing](https://github.com/varlottaang/jasmineTesting/wiki/Bug-fixing)
 * [Audit](https://github.com/varlottaang/jasmineTesting/wiki/Audit)
